@@ -1,0 +1,265 @@
+.cg-contact-form-main-container {
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 80px 0px;
+}
+
+.cg-contact-form-main-container .cg-contact-container {
+  display: flex;
+  width: 90%;
+  max-width: 1400px;
+}
+
+.cg-contact-form-main-container h1 {
+  font-family: "Montserrat";
+  font-weight: 450;
+  font-size: 50px;
+  letter-spacing: -1px;
+  line-height: 1.3em;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.cg-contact-form-main-container p {
+  font-family: "Mulish";
+  color: #333;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4em;
+  margin-bottom: 15px;
+}
+
+.cg-contact-form-main-container .cg-contact-banner {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 60px 0;
+  width: 95%;
+  border-radius: 15px;
+  position: relative;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+  max-width: 1400px;
+  margin-bottom: 50px;
+}
+
+.cg-contact-form-main-container .contact-form {
+  flex: 2;
+}
+
+.cg-contact-form-main-container .contact-form h2 {
+  color: #000;
+  font-family: montserrat;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2em;
+  margin-bottom: 10px;
+}
+
+.cg-contact-form-main-container .contact-form h2 span{
+  -webkit-text-fill-color: #0000;
+    background: linear-gradient(90deg, #705cec, #1f68e8);
+    -webkit-background-clip: text;
+    font-weight: 600;
+}
+
+.cg-contact-form-main-container .form-group {
+  margin-bottom: 15px;
+}
+
+.cg-contact-form-main-container .cg-contact-button {
+  background: linear-gradient(90deg, #705cec, #1f68e8);
+  border-radius: 8px;
+  color: #fff;
+  font-family: "Montserrat";
+  font-weight: 550;
+  font-size: 18px;
+  letter-spacing: -0.3px;
+  padding: 12px 30px;
+  border: none;
+  margin-top: 10px;
+}
+
+.cg-contact-form-main-container .cg-contact-button:hover {
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+.cg-contact-form-main-container .form-group input,
+.cg-contact-form-main-container .form-group textarea {
+  width: 90%;
+  padding: 15px 15px 15px 15px;
+  font-size: 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  font-family: "Mulish";
+  color: black;
+}
+
+.cg-contact-form-main-container .form-group input:focus,
+.cg-contact-form-main-container .form-group textarea:focus {
+  color: #000;
+  outline: 3px solid rgba(112, 92, 236, 0.1);
+}
+
+.cg-contact-form-main-container .form-group textarea {
+  height: 150px;
+  resize: none;
+}
+
+/* .cg-contact-form-main-container .submit-btn {
+  width: 90%;
+  padding: 12px 20px;
+  font-weight: 300;
+  background: linear-gradient(90deg,
+    rgba(112, 92, 236, 1) 0%,
+    rgba(42, 81, 186, 1) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  margin-top: 30px;
+  margin-right: 20px;
+  font-size: 18px;
+  font-family: "Inter";
+}
+.cg-contact-form-main-container .submit-btn:hover{
+  background: linear-gradient(90deg,
+  rgba(42, 81, 186, 1) 0%,
+  rgba(112, 92, 236, 1) 100%);
+} */
+
+/* Accordion CSS */
+
+.accordian .svg-inline--fa fa-plus {
+  font-weight: 100;
+}
+
+.cg-contact-form-main-container .accordian {
+  flex: 1.5;
+  margin-top: 46px;
+}
+
+.cg-contact-form-main-container .accordion-item {
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.cg-contact-form-main-container .accordion-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 20px;
+  position: relative;
+}
+
+.cg-contact-form-main-container .accordian .active {
+  text-decoration: none;
+}
+
+.cg-contact-form-main-container .accordion-title:hover h4 {
+  color: #5a4abd;
+}
+
+.cg-contact-form-main-container .accordion-title .icon {
+  transition: transform 0.3s ease-in-out;
+    /* Smooth rotation transition */
+}
+
+.cg-contact-form-main-container .accordion-title.active .icon {
+  transform: rotate(180deg);
+  /* Rotate the icon 180 degrees when active */
+}
+
+.cg-contact-form-main-container .accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #f2f2f2;
+  border-radius: 15px;
+}
+
+.cg-contact-form-main-container .accordian h4 {
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5rem;
+}
+
+.cg-contact-form-main-container .accordion-content.open {
+  max-height: 600px;
+  padding: 20px;
+  padding-top: 0px;
+}
+
+/* RESPONSIVE */
+
+
+@media screen and (max-width:1024px) {
+  .cg-contact-form-main-container .cg-contact-container {
+    width: 90%;
+
+  }
+
+  .cg-contact-form-main-container .contact-form h2 {
+    font-size: 40px;
+
+  }
+
+  .cg-contact-form-main-container .accordian {
+
+    margin-top: 48px;
+  }
+
+  .cg-contact-form-main-container .accordion-title {
+    padding: 18px;
+
+  }
+
+  .cg-contact-form-main-container .accordian h4 {
+    font-size: 16px;
+
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .cg-contact-form-main-container {
+
+    padding: 60px 0px;
+  }
+
+  .cg-contact-form-main-container .contact-form {
+    padding-bottom: 60px;
+  }
+
+  .cg-contact-form-main-container .contact-form h2 {
+    font-size: 26px;
+  }
+
+  .cg-contact-form-main-container .cg-contact-container {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 1400px;
+  }
+
+
+  .cg-contact-form-main-container .form-group input,
+  .cg-contact-form-main-container .form-group textarea {
+    width: 100%;
+  }
+
+  .cgwb-mt {
+    width: 100% !important;
+  }
+
+  .cg-contact-form-main-container .accordian {
+    margin-top: 0px;
+  }
+
+  .cg-contact-form-main-container .accordion-title {
+    padding: 15px;
+  }
+}

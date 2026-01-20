@@ -1,0 +1,219 @@
+.cv-why-choose {
+    background-color: #fff;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: flex-start;
+    padding: 80px;
+}
+
+.cv-why-choose .wh-row {
+    max-width: 1400px;
+    width: 80%;
+    display: flex;
+}
+
+.cv-why-choose .wh-row .wh-column {
+    width: 47%;
+}
+
+.cv-why-choose #wcu-img {
+    width: 600px;
+}
+
+.cv-why-choose .wh-row .column-b {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 0px 80px 80px;
+}
+
+.cv-why-choose .wh-row .column-b h2 {
+    font-family: "montserrat";
+    line-height: 1.2em;
+    color: #000000;
+    font-size: 36px;
+    font-weight: 400;
+    /* margin-bottom: 20px; */
+
+}
+
+.cv-why-choose .wh-row .column-b h2 span {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+}
+
+.cv-why-choose .wh-row .column-b li {
+    font-family: "Mulish";
+    display: flex;
+    font-size: 16px;
+    color: #000;
+    /* margin-bottom: 15px; */
+    font-weight: 450;
+    column-gap: 10px;
+    line-height: 1.6em;
+}
+.cv-why-choose .column-b i{
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cv-why-choose .career-gennie-web-button{
+    font-weight: 550;
+    font-family: "Montserrat";
+    padding: 12px 30px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    border-radius: 8px;
+    letter-spacing: -0.3px;
+    color: #fff;
+}
+
+.cv-why-choose .career-gennie-web-button:hover{
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+
+@media screen and (max-width:1366px) {
+    .cv-why-choose .wh-row {
+        width: 90%;
+    }
+}
+@media screen and (max-width:1024px) {
+    .cv-why-choose {
+        display: flex;
+         padding: 80px 0px;
+    }
+    
+    .cv-why-choose .wh-row {
+        width: 90%;
+        gap: 40px;
+    }
+    
+    .cv-why-choose .wh-row .wh-column {
+        width: 47%;
+    }
+    
+    .cv-why-choose #wcu-img {
+        width: 500px;
+    }
+    .cv-why-choose .wh-row .column-b {
+        padding: 40px 0px 60px 60px;
+    }
+    .cv-why-choose .wh-row .column-b h2 {
+       
+        font-size: 35px;
+        
+    }
+    .cv-why-choose .wh-row .column-b li {
+
+        font-size: 16px;
+     
+      
+    }
+
+}
+@media screen and (max-width: 768px){
+    .cv-why-choose {
+     
+        padding: 60px 0px;
+    }
+    .cv-why-choose .wh-row .wh-column {
+        width: 100%;
+    }
+    .cv-why-choose .wh-row .column-a {
+       
+        text-align: center;
+    }
+    .cv-why-choose #wcu-img {
+        width: 400px;
+    }
+    .cv-why-choose .wh-row {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    .cv-why-choose .wh-row .column-b {
+        padding: 0px;
+    }
+    .cv-why-choose .wh-row .column-b li {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 450px) {
+    .cv-about-us-sec .cva-row h2 {
+        font-size: 26px;
+        text-align: start;
+    }
+
+    .cv-about-us-sec .cva-row h2 span {
+        color: #5a4abd !important;
+    }
+
+    .cv-about-us-sec .cva-row .cva-column li {
+        font-size: 12px;
+        margin-bottom: 10px;
+        width: 100%;
+        /* align-items: center; */
+    }
+
+    .cv-about-us-sec .column-a {
+        padding: 0;
+        padding:60px 0px;
+     
+        z-index: 5;
+        width: 100%;
+     
+    }
+
+    .cv-why-choose .wh-row {
+        width: 90%;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .cv-why-choose {
+        padding: 60px 0;
+    }
+
+    .cv-why-choose .wh-row .column-b {
+        padding: 0;
+        width: 90%;
+    }
+
+    .cv-why-choose .wh-row .column-b h2 {
+        font-size: 26px;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .cv-why-choose #wcu-img {
+        width: 100%;
+        zoom: 0.45;
+    }
+
+    .cv-why-choose .wh-row .column-b li {
+        font-size: 12px;
+        margin-bottom: 10px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .cv-why-choose .wh-row .wh-column {
+        width: 100%;
+        text-align: start;
+    }
+}

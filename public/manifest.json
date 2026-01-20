@@ -1,0 +1,25 @@
+{
+  "short_name": "Career Gennie",
+  "name": "Career Gennie Provides Professional Templates that Ensure Your Success in Job Progress",
+  "icons": [
+    {
+      "src": "Career Gennie Favicon.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "Career Gennie Logo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "Career Gennie White Logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

@@ -1,0 +1,234 @@
+.cg-template-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 80px 0px;
+}
+
+.cg-template-section .cg-row {
+    width: 95%;
+    max-width: 1400px;
+}
+
+.cg-template-section .background-gradient-3 {
+    position: absolute;
+    right: 0%;
+    bottom: 0%;
+    overflow: hidden;
+    z-index: -2;
+}
+
+.cg-template-section .cg-row :where(h1, h2) {
+    font-family: "Montserrat";
+    font-weight: 450;
+    font-size: 50px;
+    letter-spacing: -1px;
+    line-height: 1.3em;
+    color: #000;
+    text-align: center;
+}
+
+.cg-template-section .cg-row h2 {
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.cg-template-section .cg-row .cg-gradient-text {
+    font-weight: 600;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-template-section .cg-row-2 {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    white-space: nowrap;
+    overflow: auto;
+}
+
+.cg-template-section .cg-row-2::-webkit-scrollbar {
+    display: none;
+}
+
+.cg-template-section .cg-row-2 li {
+    list-style: none;
+    font-family: 'Montserrat';
+    color: #000;
+    letter-spacing: -0.3px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 0 5px 5px;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+
+.cg-template-section .cg-row-2 li:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-template-section .cg-row-2 .active-tab {
+    border-image: linear-gradient(to right, rgba(112, 92, 236, 1), rgba(31, 104, 232, 1)) 1;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.cg-template-section .view-all-btn {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    column-gap: 10px;
+    font-family: "Montserrat";
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-template-section .view-all-btn:hover {
+    opacity: 0.8;
+}
+
+.cg-template-section .view-all-btn i {
+    font-size: 10px;
+}
+
+.cg-template-section .cg-row-3 {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2%;
+    row-gap: 30px;
+}
+
+.cg-template-section .cg-row-3 .template-box {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+    width: 32%;
+    border-radius: 10px;
+    padding: 20px;
+    cursor: pointer;
+    position: relative;
+    user-select: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cg-template-section .cg-row-3 .template-box:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.1) 0%, rgba(31, 104, 232, 0.1) 100%);
+}
+
+.cg-template-section .cg-row-3 .template-box .resume-preve img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(112, 92, 236, 0.2);
+}
+
+.cg-template-section .cg-row-3 .template-box .resume-preve .cg-temp-loading {
+    height: 600px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cg-template-section .cg-row-3 .template-box .resume-preve .cg-temp-loading img {
+    width: 60px;
+    box-shadow: none;
+    animation: FadeIMG 2s ease-in-out infinite alternate;
+}
+
+.cg-template-section .cg-row-3 .template-box button {
+    width: calc(50% - 10px);
+    border: none;
+    font-size: 16px;
+    font-weight: 550;
+    font-family: "Montserrat";
+    padding: 12px 30px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    border-radius: 8px;
+    letter-spacing: -0.3px;
+    color: #fff;
+    transition: all 0.4s;
+}
+
+.cg-template-section .cg-row-3 .template-box button:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+.cg-template-section .cg-row-3 .template-box button:nth-last-child(2) {
+    position: relative;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.1) 0%, rgba(31, 104, 232, 0.1) 100%);
+}
+
+.cg-template-section .cg-row-3 .template-box button:nth-last-child(2) span {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-template-section .cg-row-3 .template-box button:nth-last-child(2):hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+}
+
+@media screen and (max-width: 768px) {
+    .cg-template-section {
+        padding: 60px 0;
+    }
+
+    .cg-template-section .cg-row-3 {
+        column-gap: 4%;
+    }
+
+    .cg-template-section .cg-row-3 .template-box {
+        width: 48%;
+    }
+
+    .cg-template-section .cg-row-3 .template-box button {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .cg-template-section .cg-row-1 h1 {
+        font-size: 30px;
+    }
+
+    .cg-template-section .cg-row-1 h1 br {
+        display: none;
+    }
+
+    .cg-template-section .cg-row-1 h2 {
+        font-size: 26px;
+    }
+
+    .cg-template-section .cg-row-2 {
+        justify-content: flex-start;
+    }
+
+    .cg-template-section .cg-row-3 {
+        width: 90%;
+    }
+
+    .cg-template-section .cg-row-3 .template-box {
+        min-width: 100%;
+    }
+
+    .cg-template-section .view-all-btn {
+        justify-content: center;
+    }
+
+    .cg-template-section .background-gradient-3 {
+        display: none;
+    }
+}

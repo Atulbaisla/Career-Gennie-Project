@@ -1,0 +1,96 @@
+.cg-pp-page .cg-pp-header {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+    position: relative;
+}
+.cg-pp-page .cg-pp-header .cg-pp-banner {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px 0;
+    width: 95%;
+    max-width: 1400px;
+    border-radius: 15px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+}
+.cg-pp-page .cg-pp-header .cg-pp-banner h1 {
+    font-family: "Montserrat";
+    font-size: 50px;
+    font-weight: 450;
+    letter-spacing: -1px;
+    line-height: 1.3em;
+    color: #000;
+}
+.cg-pp-page .cg-pp-content {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+.cg-pp-page .cg-pp-section {
+    max-width: 1400px;
+    width: 80%;
+    padding: 80px 0px;
+}
+.cg-pp-page h2:first-child {
+    margin-top: 0px;
+}
+.cg-pp-page h2 {
+    font-family: "Montserrat";
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.2em;
+    margin: 20px 0;
+    color: #000;
+}
+.cg-pp-page p,
+.cg-pp-page li {
+    font-family: "Mulish";
+    font-weight: 450;
+    font-size: 16px;
+    line-height: 1.6em;
+    color: #000;
+}
+.cg-pp-page a {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    text-decoration: none;
+    font-weight: 600;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none;
+}
+.cg-pp-page a:hover {
+    text-decoration: underline;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cg-pp-page .cg-pp-header .cg-pp-banner {
+        padding: 30px 15px;
+    }
+    .cg-pp-page .cg-pp-header .cg-pp-banner h1 {
+        font-size: 35px;
+    }
+    .cg-pp-page .cg-pp-section {
+        width: 90%;
+        padding: 60px 0;
+    }
+    .cg-pp-page h2 {
+        font-size: 24px;
+    }
+}
+@media (max-width: 450px) {
+    .cg-pp-page .cg-pp-header .cg-pp-banner {
+        padding: 25px 10px;
+    }
+    .cg-pp-page .cg-pp-header .cg-pp-banner h1 {
+        font-size: 30px;
+    }
+    .cg-pp-page h2 {
+        font-size: 22px;
+    }
+    .cg-pp-page p,
+    .cg-pp-page li {
+        font-size: 15px;
+    }
+}

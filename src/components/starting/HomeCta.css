@@ -1,0 +1,212 @@
+.cg-home-cta-sec {
+  width: 100vw;
+  display: flex;
+  position: relative;
+  padding-bottom: 80px;
+  justify-content: center;
+}
+
+.cg-home-cta-sec .cg-hcta-box {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 60px;
+  width: 95%;
+  border-radius: 20px;
+  position: relative;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+  max-width: 1400px;
+  overflow: hidden;
+  gap: 20px;
+}
+
+.cg-home-cta-sec .cg-hcta-box p {
+  font-family: mulish;
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.6em;
+  color: #000000;
+  /* margin-bottom: 20px; */
+  width: 60%;
+}
+
+.cg-home-cta-sec .cg-hcta-box h2 {
+  font-family: "montserrat";
+  line-height: 1.2em;
+  color: #000000;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  text-align: center;
+  /* margin-bottom: 20px; */
+}
+
+.cg-home-cta-sec .cg-hcta-box h2 span {
+  /* color: #5a4abd; */
+  background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+.cg-home-cta-sec .cg-hcta-box .career-gennie-cta-button {
+  padding: 12px 30px;
+  border: none;
+  font-family: "Montserrat";
+  font-weight: 550;
+  font-size: 16px;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+  letter-spacing: -0.3px;
+  border-radius: 8px;
+  color: #ffffff;
+}
+
+.cg-home-cta-sec .cg-hcta-box .career-gennie-cta-button:hover{
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+.cg-home-cta-sec .cg-image-sections {
+  display: flex;
+  align-items: center;
+  transform: rotate(20deg);
+}
+
+.cg-home-cta-sec .cg-image-scroll {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  width: 100%;
+  transition: transform 0.2s ease;
+}
+
+.cg-home-cta-sec .cg-image-sections .cg-image-scroll img {
+  width: 95%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.cg-home-cta-sec .cg-image-sections {
+  position: absolute;
+  height: 100%;
+  width: 32%;
+  top: 0;
+  right: -3%;
+}
+
+.cg-home-cta-sec .cg-hcta-box .cg-image-sections .cg-image-scroll .scroll-down,
+.scroll-up {
+  position: relative;
+}
+
+.section-down img .scroll-up img {
+  display: block;
+  width: 100%;
+}
+
+@keyframes scroll-down {
+  0% {
+    transform: translateY(0%);
+  }
+
+  100% {
+    transform: translateY(-20%);
+  }
+}
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0%);
+  }
+
+  100% {
+    transform: translateY(30%);
+  }
+}
+
+.cg-image-sections .scroll-down {
+  animation: scroll-down 8s linear infinite;
+}
+
+.cg-image-sections .scroll-up {
+  animation: scroll-up 8s linear infinite;
+}
+
+@media screen and (max-width: 1024px) {
+  .cg-home-cta-sec .cg-hcta-box {
+    padding: 30px 80px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box h2 {
+    font-size: 35px;
+  }
+}
+
+.cg-home-cta-sec .cg-image-sections {
+  width: 28%;
+}
+
+@media screen and (max-width: 768px) {
+  .cg-home-cta-sec {
+    padding-bottom: 60px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box {
+    padding: 30px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box h2 {
+    font-size: 28px;
+    text-align: left;
+    margin-bottom: 0px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .cg-home-cta-sec .cg-hcta-box {
+    padding: 25px 15px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box {
+    row-gap: 20px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box .career-gennie-cta-button {
+    padding: 12px 30px;
+    border: none;
+    font-family: "Montserrat";
+    font-weight: 550;
+    font-size: 14px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    letter-spacing: -0.3px;
+    border-radius: 8px;
+    color: #ffffff;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box h2 {
+    text-align: left;
+    width: 70%;
+    z-index: 2;
+    line-height: 1.4em;
+    font-size: 22px;
+  }
+
+  .cg-home-cta-sec .cg-hcta-box p {
+    text-align: left;
+    z-index: 1;
+    display: none;
+    width: 90% !important;
+  }
+
+  .cg-home-cta-sec .cg-image-sections {
+    width: 43%;
+    z-index: 0;
+    right: -4%;
+    transform: rotate(23deg);
+  }
+
+  .cg-home-cta-sec .cg-hcta-box .cg-image-scroll:nth-last-child(1) {
+    display: none;
+  }
+}

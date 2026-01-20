@@ -1,0 +1,262 @@
+.my-template {
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0px;
+}
+
+.my-template .my-template-row {
+    max-width: 1400px;
+    width: 95%;
+}
+
+.my-template .my-template-row .target-heading{
+    margin-bottom: 20px;
+    font-weight: 400;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    font-family: Montserrat;
+}
+
+.my-template .my-template-row .gradient-heading{
+    -webkit-text-fill-color: #0000;
+    background: linear-gradient(90deg, #705cec, #1f68e8);
+    -webkit-background-clip: text;
+    font-weight: 600;
+}
+
+.my-template .my-template-row .heading {
+    font-family: "montserrat";
+    font-size: 1.8rem;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.my-template .my-template-row .all-templates {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 2%;
+    row-gap: 30px;
+}
+
+.my-template .my-template-row .all-templates .default-msg{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.my-template .my-template-row .all-templates .temp-box {
+    width: 32%;
+    background: linear-gradient(90deg, #705cec0d, #1f68e80d);
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 20px;
+    transition: 0.3s;
+    position: relative;
+    
+}
+
+.my-template .my-template-row .all-templates .temp-box:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.1) 0%, rgba(31, 104, 232, 0.1) 100%);
+}
+
+.my-template .my-template-row .all-templates .temp-box .resume-prev {
+    /* width: 793.7008px; */
+    zoom: 0.511;
+    cursor: pointer;
+    margin-bottom: 40px;
+}
+
+/* BUTTONS */
+
+.my-template .my-template-row .all-templates .temp-box .delete-temp {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    color: #fe2e2e;
+    padding: 10px;
+    border-radius: 50%;
+    border-top-right-radius: 8px;
+    background-color: #ffc5c5;
+    animation: Fade 0.3s linear;
+    display: none;
+    z-index: 2;
+}
+      
+.my-template .my-template-row .all-templates .temp-box:hover .delete-temp {
+    display: block;
+}
+
+.my-template .my-template-row .all-templates .temp-box .buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.my-template .my-template-row .all-templates .temp-box button {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    padding: 12px 30px;
+    font-family: "inter";
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.my-template .my-template-row .all-templates .temp-box .buttons .prev-btn {
+    color: #fff;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 550;
+    letter-spacing: -0.3px;
+    background: linear-gradient(90deg, #705cec1a, #1f68e81a);
+}
+
+.my-template .my-template-row .all-templates .temp-box .buttons .prev-btn span{
+    -webkit-text-fill-color: #0000;
+    background: linear-gradient(90deg, #705cec, #1f68e8);
+    -webkit-background-clip: text;
+}
+
+.my-template .my-template-row .all-templates .temp-box .prev-btn:hover{
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.05) 0%, rgba(31, 104, 232, 0.05) 100%);
+}
+
+.my-template .my-template-row .all-templates .temp-box .buttons .use-btn {
+    background: linear-gradient(90deg, #705cec, #1f68e8);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 550;
+    letter-spacing: -.3px;
+    padding: 12px 30px;
+    transition: all .4s;
+}
+
+.my-template .my-template-row .all-templates .temp-box .use-btn:hover{
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+/* DEFAULT MESSAGE */
+
+
+.my-template .my-template-row .all-templates .default-msg p {
+    color: #000;
+    font-family: mulish;
+    font-size: 16px;
+    font-weight: 450;
+    line-height: 1.6em;
+    margin-bottom: 40px;
+}
+
+.my-template .my-template-row .all-templates .default-msg a {
+    background: linear-gradient(90deg, #705cec, #1f68e8);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 550;
+    letter-spacing: -.3px;
+    padding: 12px 30px;
+    transition: all .4s;
+}
+
+.my-template .my-template-row .all-templates .default-msg a:hover{
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+
+@media screen and (max-width:1440px) {
+    .my-template .my-template-row .all-templates .temp-box .resume-prev { 
+        zoom: 0.45;
+    }
+}
+@media screen and (max-width:1280px) {
+    .my-template .my-template-row .all-templates .temp-box .resume-prev {
+        zoom: 0.38;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .my-template .my-template-row {
+        width: 90%;
+    }
+
+    .my-template .my-template-row .all-templates {
+        display: flex;
+        justify-content: space-between;  
+    }
+
+    .my-template .my-template-row .all-templates .temp-box {
+        width: 48%;
+    }
+
+    .my-template .my-template-row .all-templates .temp-box .resume-prev {
+        zoom: 0.52;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .my-template {
+        padding: 60px 0px;
+    }
+
+    .my-template .my-template-row {
+        width: 90%;
+    }
+    .my-template .my-template-row .all-templates .temp-box .resume-prev {
+        zoom: 0.45;
+    }
+
+    .my-template .my-template-row .all-templates {
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+        column-gap: 4%;
+    }
+
+    .my-template .my-template-row .all-templates .temp-box {
+        width: 48%;
+        zoom: 0.78;
+    }
+    .my-template .my-template-row .all-templates {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .my-template {
+        padding: 30px 0px;
+    }
+
+    .my-template .my-template-row {
+        width: 90%;
+    }
+
+    .my-template .my-template-row .all-templates {
+        display: flex;
+        justify-content: flex-start;
+        width: 100%;
+        column-gap: 4%;
+    }
+
+    .my-template .my-template-row .all-templates .temp-box {
+        width: 48%;
+        zoom: 0.54;
+    }
+
+    .my-template .my-template-row .all-templates .temp-box .resume-prev {
+        zoom: 0.35;
+    }
+    .my-template .my-template-row .all-templates {
+        text-align: center;
+    }
+}

@@ -1,0 +1,68 @@
+.certificate-form form .certificate-datepic-monthdate {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.certificate-form form .month-year-pickers {
+    position: relative;
+    width: 100%;
+}
+
+.certificate-form form .month-year-pickers .start-end-date {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    outline: none;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    width: 100%;
+    font-family: "mulish", sans-serif;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.certificate-form .certificate-content .certificate-del-add-button {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.certificate-form .certificate-content:nth-last-child(1) .certificate-del-add-button{
+    padding-bottom: 0;
+}
+
+.certificate-form form .certificate-textarea-delete-section {
+    position: relative;
+}
+
+.certificate-form form hr {
+    width: 93%;
+    border: none;
+    height: 1px;
+    background-color: #ccd2f9;
+}
+
+.certificate-form form .certificate-del-add-button i {
+    background-color: #fff;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50%;
+    padding: 10px 13px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+/* responsive */
+@media screen and (max-width:450px) {
+    .certificate-form form .certificate-datepic-monthdate {
+        flex-wrap: wrap;
+    }
+
+}

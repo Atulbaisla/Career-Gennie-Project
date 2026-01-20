@@ -1,0 +1,117 @@
+.delete-alert-popup {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.delete-alert-popup .popup {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.delete-alert-popup .popup-header {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.delete-alert-popup .popup-header .close-button {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  color: #555;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  transition: color 0.3s ease;
+}
+
+.delete-alert-popup .popup-header .close-button:hover {
+  color: red;
+  animation: AnimOnCancelBtn 0.2s linear forwards alternate;
+}
+
+.delete-alert-popup h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  color: #000;
+}
+
+.delete-alert-popup .popup-message {
+  font-size: 14px;
+  line-height: 22px;
+  color: #555;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+.delete-alert-popup .popup-actions {
+  display: flex;
+  justify-content: space-around;
+}
+
+.delete-alert-popup .cancel-button,
+.delete-button {
+  font-size: 14px;
+}
+
+.delete-alert-popup .cancel-button {
+  background: #ededed;
+  border-radius: 5px;
+  font-style: normal;
+  outline: 1px solid#000000;
+}
+
+.delete-alert-popup .popup-actions button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  font-family: "Montserrat";
+}
+
+.delete-alert-popup .cancel-button:hover {
+  background-color: #ccc;
+}
+
+.delete-alert-popup .delete-button {
+  background-color: #FE4B4B;
+  border-radius: 5px;
+  font-style: normal;
+}
+
+.delete-alert-popup .delete-button:hover {
+  background-color: #E60101;
+}
+
+.delete-alert-popup .alert-icon {
+  font-size: 20px;
+  color: #FF0505;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background-color: #FFC0C0;
+  border-radius: 50%;
+  padding: 10px;
+  position: relative;
+  margin: 0 auto;
+}

@@ -1,0 +1,180 @@
+.cg-header {
+    width: 100vw;
+    padding: 15px 0px;
+    background: rgb(112, 92, 236);
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.cg-header .header-row {
+    max-width: 1400px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cg-header .career-logo {
+    width: 170px;
+    cursor: pointer;
+}
+
+.cg-header .header-row .menu {
+    display: flex;
+}
+
+.cg-header .header-row .menu li {
+    list-style: none;
+    padding: 0px 15px;
+    padding-bottom: 2px;
+    border-right: 1.5px solid #fff;
+}
+
+.cg-header .header-row .menu li a {
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Montserrat';
+}
+
+.cg-header .header-row .menu li a:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.cg-header .header-row .menu li:nth-child(1) {
+    padding-left: 0px;
+}
+
+.cg-header .header-row .menu li:nth-last-child(1) {
+    border-right: none;
+    padding-right: 0px;
+}
+
+.cg-header .header-row .header-btn {
+    display: flex;
+    column-gap: 20px;
+    align-items: center;
+}
+
+.cg-header .header-row .resp-btns {
+    display: none;
+}
+
+.cg-header .header-row .header-btn a {
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter';
+    transition: 0.3s;
+    padding: 8px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.cg-header .header-row .header-btn .login-btn {
+    background-color: transparent;
+    color: #fff;
+    outline: 1px solid #fff;
+}
+
+.cg-header .header-row .header-btn .signup-btn {
+    background-color: #fff;
+    color: #3051BB;
+}
+
+.cg-header .header-row .header-btn .login-btn:hover {
+    background-color: #fff;
+    outline: none;
+}
+
+.cg-header .header-row .header-btn .login-btn:hover {
+    color: #3051BB;
+}
+
+.cg-header .header-row .header-btn .signup-btn:hover {
+    background-color: transparent;
+    outline: 1px solid #fff;
+}
+
+.cg-header .header-row .header-btn .signup-btn:hover {
+    color: #fff;
+}
+
+.main-header .header-row .header-btn .contact-us {
+    text-decoration: none;
+    color: #fff;
+    font-family: "Montserrat";
+    margin-right: 60px;
+}
+
+/* AFTER LOGIN */
+
+.cg-header .profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+
+}
+
+/* Hamburger Menu hidden on larger screens */
+
+.navbarPop-main-container {
+    color: white;
+    cursor: pointer;
+    margin-left: 18px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+}
+
+.cg-header .cv-menu-icon {
+    font-size: 20px;
+    color: #fff;
+}
+
+.cg-header .header-row svg {
+    cursor: pointer;
+}
+
+/* Responsive Design for Mobile */
+@media screen and (max-width: 768px) {
+    .cg-header .header-row .menu {
+        display: none;
+    }
+
+    .cg-header .header-row .header-btn .login-btn {
+        padding: 0px;
+        padding-right: 2px;
+        outline: none;
+    }
+
+    .cg-header .header-row .header-btn .login-btn:hover {
+        color: #fff;
+    }
+
+    .cg-header .header-row .header-btn .login-btn:hover {
+        background: none;
+    }
+
+    .cg-header .profile {
+        display: none;
+    }
+
+    .cg-header .header-row .resp-btns {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .cg-header .header-row .header-btn a {
+        display: none;
+    }
+}

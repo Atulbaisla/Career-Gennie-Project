@@ -1,0 +1,209 @@
+.cg-home-banner {
+  width: 100vw;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.cg-home-banner .background-gradient-1 {
+  position: absolute;
+  left: -15%;
+  top: 30%;
+}
+
+.cg-home-banner .background-gradient-2 {
+  position: absolute;
+  right: -5%;
+  top: 5%;
+}
+
+.cg-home-banner .cg-row {
+  max-width: 1400px;
+  width: 95%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.cg-home-banner .cg-row .cg-column {
+  width: 48%;
+  position: relative;
+}
+
+.cg-home-banner .cg-row .cg-column-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.cg-home-banner .cg-row .cg-column-1 h1 {
+  font-family: "Montserrat";
+  font-weight: 450;
+  font-size: 50px;
+  letter-spacing: -1px;
+  line-height: 1.3em;
+  color: #000;
+}
+
+.cg-home-banner .cg-row .cg-column-1 .cg-gradient-text {
+  font-weight: 600;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cg-home-banner .cg-row .cg-column-1 p {
+  font-family: "Mulish";
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 1.6em;
+  color: #000;
+}
+
+.cg-home-banner .cg-row .cg-column-1 a {
+  display: inline-block;
+  font-weight: 550;
+  font-family: "Montserrat";
+  padding: 12px 30px;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+  border-radius: 8px;
+  letter-spacing: -0.3px;
+  color: #fff;
+}
+
+.cg-home-banner .cg-row .cg-column-1 a:hover {
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+.cg-home-banner .cg-row .cg-column-1 h4 {
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  line-height: 1.6em;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.8) 0%, rgba(31, 104, 232, 0.8) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cg-home-banner .cg-row .cg-column-1 .companies img {
+  width: 40px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background-color: #fff;
+  position: relative;
+}
+
+.cg-home-banner .cg-row .cg-column-2 .slide {
+  width: 400px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  backface-visibility: hidden;
+  /* transform-style: preserve-3d; */
+  transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+  filter: drop-shadow(2px -2px 10px rgba(112, 92, 236, 0.2));
+}
+
+.cg-home-banner .cg-row .cg-column-2 .slide:nth-child(1) {
+  opacity: 0;
+  animation: flip 9s infinite;
+  animation-delay: 0s;
+}
+
+.cg-home-banner .cg-row .cg-column-2 .slide:nth-child(2) {
+  opacity: 0;
+  animation: flip 9s infinite;
+  animation-delay: 3s;
+}
+
+.cg-home-banner .cg-row .cg-column-2 .slide:nth-child(3) {
+  opacity: 0;
+  animation: flip 9s infinite;
+  animation-delay: 6s;
+}
+
+@keyframes flip {
+  0% {
+    opacity: 0;
+    transform: rotateY(90deg);
+  }
+
+  10% {
+    opacity: 1;
+    transform: rotateY(0deg);
+  }
+
+  30% {
+    opacity: 1;
+    transform: rotateY(0deg);
+  }
+
+  40% {
+    opacity: 0;
+    transform: rotateY(-90deg);
+  }
+
+  100% {
+    opacity: 0;
+    transform: rotateY(-90deg);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .cg-home-banner {
+    padding-top: 60px;
+    overflow-x: hidden;
+  }
+
+  .cg-home-banner .cg-row {
+    gap: 40px;
+  }
+
+  .cg-home-banner .cg-row .cg-column {
+    width: 100%;
+  }
+
+  .cg-home-banner .cg-row .cg-column-1 {
+    align-items: center;
+  }
+
+  .cg-home-banner .cg-row .cg-column-2 {
+    height: 350px;
+  }
+
+  .cg-home-banner .cg-row .cg-column-2 .slide {
+    width: 350px;
+  }
+
+  .cg-home-banner .cg-row .cg-column-1 :where(h1, p) {
+    text-align: center;
+  }
+
+  .cg-home-banner .cg-row .cg-column-1 .companies {
+    margin-left: 40px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .cg-home-banner .cg-row .cg-column-1 h1 {
+    font-size: 30px;
+  }
+
+  .cg-home-banner .background-gradient-1 {
+    width: 500px;
+    top: 0px;
+    left: 0px;
+    opacity: 0.6;
+  }
+
+  .cg-home-banner .background-gradient-2 {
+    width: 500px;
+    top: 300px;
+    right: 0px;
+  }
+}

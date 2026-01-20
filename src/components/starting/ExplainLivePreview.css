@@ -1,0 +1,169 @@
+.cg-live-prev-section {
+    width: 100vw;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.cg-live-prev-section .background-gradient-7 {
+    position: absolute;
+    right: -10%;
+    top: -60%;
+    overflow: hidden;
+    opacity: 0.5;
+}
+
+.cg-live-prev-section .cg-row {
+    width: 95%;
+    max-width: 1400px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.cg-live-prev-section .cg-row .cg-column {
+    width: 48%;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 h2 {
+    display: inline;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 36px;
+    letter-spacing: -1px;
+    line-height: 1.3em;
+    color: #000;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 .cg-gradient-text {
+    font-weight: 600;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 p,
+.cg-live-prev-section .cg-row .cg-column-1 .our-features span {
+    font-family: "Mulish";
+    font-weight: 450;
+    font-size: 16px;
+    line-height: 1.6em;
+    color: #000;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 .our-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 .our-features li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 .our-features li i {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 a {
+    font-weight: 550;
+    font-family: "Montserrat";
+    padding: 12px 30px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    border-radius: 8px;
+    letter-spacing: -0.3px;
+    color: #fff;
+}
+
+.cg-live-prev-section .cg-row .cg-column-1 a:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+}
+
+.cg-live-prev-section .cg-row .cg-column-2 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cg-live-prev-section .cg-row .cg-column-2 .cg-vid-wrapper {
+    display: inline-block;
+    /* background: linear-gradient(90deg, rgba(112, 92, 236, 0.2) 0%, rgba(31, 104, 232, 0.2) 100%); */
+    background-size: cover;
+    /* padding: 20px; */
+    border-radius: 10px;
+}
+
+.cg-live-prev-section .cg-row .cg-column-2 .cg-vid-wrapper video {
+    width: 450px;
+    border-radius: 10px;
+    /* box-shadow: 0px 0px 20px rgba(112, 92, 236, 0.2); */
+}
+
+@media screen and (max-width: 768px) {
+    .cg-live-prev-section {
+        padding: 60px 0;
+    }
+
+    .cg-live-prev-section .cg-row {
+        gap: 40px;
+        flex-direction: column-reverse;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column {
+        width: 100%;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-1 {
+        align-items: center;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-1 h2,
+    .cg-live-prev-section .cg-row .cg-column-1 p {
+        text-align: center;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-2 {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .cg-live-prev-section .cg-row .cg-column-1 h2 {
+        font-size: 26px;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-1 p br {
+        display: none;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-2 .cg-vid-wrapper {
+        width: 95%;
+    }
+
+    .cg-live-prev-section .cg-row .cg-column-2 .cg-vid-wrapper video {
+        width: 100%;
+    }
+
+    .cg-live-prev-section .background-gradient-7 {
+        display: none;
+    }
+}

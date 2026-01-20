@@ -1,0 +1,305 @@
+.cg-db-section {
+    padding: 80px 0;
+    font-family: 'Montserrat';
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.cg-db-section .background-gradient-4 {
+    position: absolute;
+    left: -10%;
+    top: -10%;
+    overflow: hidden;
+}
+
+.cg-db-section .cg-row h2 {
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 36px;
+    letter-spacing: -1px;
+    line-height: 1.3em;
+    color: #000;
+    text-align: center;
+}
+
+.cg-db-section .cg-row h2 span {
+    background: linear-gradient(90deg, hsl(248, 79%, 64%) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cg-db-section .cg-row {
+    max-width: 1400px;
+    width: 95%;
+    margin-bottom: 50px;
+}
+
+.cg-db-section .cg-row span {
+    font-weight: 600;
+    color: #5A4ABD;
+}
+
+.cg-db-section .cg-column i {
+    padding-right: 10px;
+    font-size: 1.4rem;
+}
+
+.cg-db-section .cg-row-2 {
+    max-width: 1400px;
+    width: 60%;
+    display: flex;
+    column-gap: 6%;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-list i {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, hsl(248, 79%, 64%) 0%, rgba(31, 104, 232, 1) 100%);
+    color: white;
+    font-size: 15px;
+    border-radius: 50%;
+    margin-right: 10px;
+    padding-right: 0px;
+}
+
+.cg-db-section .cg-row-2 .cg-column,
+.cg-db-section .cg-row-2 .cg-column-2 {
+    width: 47%;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-active-tab {
+    color: #fff;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-active-tab .designation-list h3 {
+    color: white;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-active-tab i {
+    background: transparent;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-active-tab h3 {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+}
+
+.cg-db-section .cg-row-2 .cg-column-2 .template-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.2) 0%, rgba(31, 104, 232, 0.2) 100%);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.cg-db-section .cg-row-2 .cg-column-2 .template-wrapper:hover .template-btn {
+    display: block;
+}
+
+.cg-db-section .cg-row-2 .cg-column-2 .template-wrapper .template-btn {
+    font-weight: 550;
+    font-family: "Montserrat";
+    padding: 12px 30px;
+    background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+    border-radius: 8px;
+    letter-spacing: -0.3px;
+    border: none;
+    color: #fff;
+    position: absolute;
+    cursor: pointer;
+    z-index: 10;
+    bottom: 50px;
+    display: none;
+    animation: templateButton 0.3s ease-in alternate;
+}
+
+.cg-db-section .cg-row-2 .cg-column-2 .template-wrapper .template-btn:hover {
+    background: linear-gradient(90deg, rgba(112, 92, 236, 0.9) 0%, rgba(31, 104, 232, 0.9) 100%);
+
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-list {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    border-radius: 40px;
+    cursor: pointer;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-list h3 {
+    margin: 0;
+    position: relative;
+    display: inline-block;
+    font-size: 18px;
+    padding: 0px 30px 0px 0px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-list:hover h3 span {
+    background: linear-gradient(90deg, hsl(248, 79%, 64%) 0%, rgba(31, 104, 232, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+}
+
+.cg-db-section .cg-row-2 .cg-column .designation-active-tab:hover h3 span {
+    -webkit-text-fill-color: #fff;
+}
+
+.cg-db-section .cg-column-2 .dimenssions .template-img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px rgba(112, 92, 236, 0.2);
+}
+
+.cg-db-section .cg-column-2 {
+    width: 45%;
+}
+
+.cg-db-section .cg-row .drowpdown {
+    display: none;
+}
+
+@media screen and (max-width:1440px) {
+    .cg-db-section .cg-row-2 {
+        width: 80%;
+
+    }
+
+    .cg-db-section .cg-row-2 .cg-column,
+    .cg-db-section .cg-row-2 .cg-column-2 {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .cg-db-section {
+        padding: 60px 0;
+    }
+
+    .cg-db-section .cg-row-2 {
+        width: 90%;
+        column-gap: 0%;
+    }
+
+    .cg-db-section .cg-row {
+        margin-bottom: 40px;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column .designation-list {
+        width: 62%;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column .designation-list h3 {
+        font-size: 16px;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column .designation-list i {
+        width: 50px;
+        height: 50px;
+    }
+
+    .cg-db-section .cg-column i {
+        font-size: 1.2rem;
+    }
+}
+
+@media screen and (max-width:768px) {
+    .cg-db-section {
+        zoom: 1;
+        padding: 60px 0;
+    }
+
+    .cg-db-section .cg-row {
+        margin-bottom: 20px;
+    }
+
+    .cg-db-section .cg-row-2 {
+        width: 90%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column-2 {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column {
+        display: none;
+    }
+
+    .cg-db-section .cg-row-2 .cg-column-2 .template-wrapper .template-btn {
+        font-size: 15px;
+        padding: 8px 24px;
+    }
+
+    .cg-db-section .cg-row .drowpdown {
+        display: flex;
+        margin-top: 20px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cg-db-section .cg-row .drowpdown .select {
+        background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(42, 81, 186, 1) 100%);
+        border-radius: 8px;
+        letter-spacing: -0.3px;
+        padding: 5px 20px 5px 0px;
+        cursor: pointer;
+    }
+
+    .cg-db-section .cg-row .drowpdown .profession-dropdown {
+        border: none;
+        padding: 8px;
+        border-radius: 10px;
+        outline: none;
+        text-align: center;
+        color: #fff;
+        font-size: 15px;
+        font-family: 'montserrat';
+        font-weight: 500;
+        padding: 8px 25px;
+        padding-right: 0;
+        border: none;
+        background: transparent;
+        position: relative;
+    }
+
+    .cg-db-section .profession-dropdown option {
+        color: #000;
+        border-radius: 5px;
+        font-weight: 500;
+    }
+
+    .cg-db-section .cg-column-2 .dimenssions {
+        zoom: 0.5;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .cg-db-section .cg-row h2 {
+        font-size: 26px;
+    }
+
+    .cg-db-section .background-gradient-4{
+        display: none;
+    }
+}

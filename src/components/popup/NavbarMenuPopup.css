@@ -1,0 +1,131 @@
+.cg-nevbar-section {
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 110;
+  animation: RightSliding 0.3s linear;
+  transition: all 0.3s;
+}
+
+/* Hamburger Menu */
+.cg-nevbar-section .nevbar-menu {
+  position: relative;
+}
+
+.cg-nevbar-section .cancel-button-icon img {
+  width: 200px;
+}
+
+.cg-nevbar-section .cancel-button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.cg-nevbar-section .cancel-button-icon .cancel-btn {
+  width: 22px;
+  height: 22px;
+  color: #000;
+  cursor: pointer;
+  right: 20px;
+}
+
+.cg-nevbar-section .nevbar-menu-logo h2 {
+  text-align: left;
+  margin: 20px 0px 30px 0px;
+  font-family: 'Montserrat', sans-serif;
+  color: black;
+  font-size: 5vmax;
+  font-weight: bold;
+  padding-left: 18px;
+}
+
+.cg-nevbar-section .nevbar-menu-items {
+  list-style: none;
+  padding-left: 0;
+  font-weight: 650;
+}
+
+.cg-nevbar-section .nevbar-menu-items li {
+  display: flex;
+  font-family: "Mulish";
+  border-bottom: 1px solid #e5e5e5;
+  padding: 20px;
+}
+
+.cg-nevbar-section .nevbar-menu-items li:hover {
+  background: #f2f2f2;
+}
+
+.cg-nevbar-section .nevbar-menu-items li svg {
+  margin-right: 10px;
+  color: black;
+  width: 20px;
+  height: 20px;
+}
+
+.cg-nevbar-section .login-signin-section {
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  border-top: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.cg-nevbar-section .login-signin-section button {
+  border: none;
+  font-size: 16px;
+  font-weight: 550;
+  font-family: "Montserrat";
+  padding: 15px 50px;
+  border-radius: 8px;
+  letter-spacing: -0.3px;
+  /* border: 2px solid transparent; */
+  color: #fff;
+}
+
+.cg-nevbar-section .login-signin-section button a {
+  text-decoration: none;
+}
+
+.cg-nevbar-section .login-signin-section .login-btn {
+  border-color: #5a4abd;
+  /* background-color: transparent; */
+  background: linear-gradient(90deg, rgba(112, 92, 236, 0.1) 0%, rgba(31, 104, 232, 0.1) 100%);
+  color: #5a4abd;
+}
+
+.cg-nevbar-section .login-signin-section .signup-btn {
+  color: #fff;
+  background: linear-gradient(90deg, rgba(112, 92, 236, 1) 0%, rgba(31, 104, 232, 1) 100%);
+}
+
+@media screen and (max-width: 768px) {
+  .cg-nevbar-section .hamburger-icon {
+    display: block;
+  }
+
+  .cg-nevbar-section .hamburger-logo {
+    display: none;
+  }
+
+  .cg-nevbar-section .login-signin-section {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .cg-nevbar-section .login-signin-section {
+    display: flex;
+  }
+}
